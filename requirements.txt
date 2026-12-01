@@ -1,5 +1,6 @@
 pyrofork
 tgcrypto
+pyromod==1.5
 pymongo
 dnspython
 python-dotenv
